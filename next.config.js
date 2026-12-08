@@ -11,6 +11,7 @@ const nextConfig = {
   },
   env: {
     LAST_UPDATED: process.env.LAST_UPDATED,
+    NEXT_PUBLIC_BASE_PATH: basePath,
   },
   ...(basePath ? { basePath, assetPrefix: basePath } : {}),
 };
