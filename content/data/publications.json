@@ -19,11 +19,8 @@
             "Preventive Care",
             "Telemedicine"
         ],
-        "links": {
-            "View Publication": "https://sca26.medi-asd.org/"
-        },
         "bibtex": "",
-        "badge": "Government Funded",
+        "badge": "Funded",
         "show_on_website": true,
         "show_in_resume": true,
         "show_in_resume_short": true
@@ -50,11 +47,8 @@
             "Wearables",
             "Women's Health"
         ],
-        "links": {
-            "View Publication": "https://sca26.medi-asd.org/"
-        },
         "bibtex": "",
-        "badge": "Government Funded and Patent Filed",
+        "badge": "Funded and Patent",
         "show_on_website": true,
         "show_in_resume": true,
         "show_in_resume_short": true
@@ -78,11 +72,8 @@
             "Telemedicine",
             "Wearables"
         ],
-        "links": {
-            "View Publication": "https://sca26.medi-asd.org/"
-        },
         "bibtex": "",
-        "badge": "Government Funded and Copyrighted",
+        "badge": "Funded and Copyright",
         "show_on_website": true,
         "show_in_resume": true,
         "show_in_resume_short": true
@@ -102,11 +93,8 @@
             "Risk Prediction",
             "Telemedicine"
         ],
-        "links": {
-            "View Publication": "https://sca26.medi-asd.org/"
-        },
         "bibtex": "",
-        "badge": "Government Funded",
+        "badge": "Funded",
         "show_on_website": true,
         "show_in_resume": true,
         "show_in_resume_short": true
@@ -125,9 +113,6 @@
             "Telemedicine",
             "AR/VR"
         ],
-        "links": {
-            "View Publication": "https://www.ovid.com/jnls/jsip/fulltext/10.4103/jsip.jsip_2026_vol_abstract_s65~abstract-no-581-virtual-reality-gaming-based-postural"
-        },
         "bibtex": "@article{jani2026abstract,\ntitle={Abstract No: 581 Virtual Reality Gaming-Based Postural Retraining in Geriatric Balance Training and Fall Prevention Programs},\nauthor={Jani, Kruti and Pithwa, Urvi},\njournal={Journal of Society of Indian Physiotherapists},\nvolume={10},\nnumber={1},\npages={118--119},\nyear={2026}}",
         "badge": "",
         "show_on_website": true,
@@ -150,9 +135,6 @@
             "Rehabilitation",
             "Sports"
         ],
-        "links": {
-            "View Publication": "https://www.ovid.com/jnls/jsip/fulltext/10.4103/jsip.jsip_2026_vol_abstract_s100~abstract-no-592-impact-of-intrinsic-and-extrinsic-foot"
-        },
         "bibtex": "@article{pithwa2026abstract, \n title={Abstract No: 592 Impact of Intrinsic and Extrinsic Foot Muscle Exercises on Foot Posture Among Individuals with Pronated Feet: A Comparative Study}, \n author={Pithwa, Urvi and Bambhaniya, Kalpana and Tank, Krupa}, \n journal={Journal of Society of Indian Physiotherapists}, \n volume={10}, \n number={1},\n pages={137--138}, \n year={2026}}",
         "show_on_website": true,
         "show_in_resume": true,
@@ -176,9 +158,6 @@
             "Rehabilitation",
             "Telemedicine"
         ],
-        "links": {
-            "View Publication": "https://www.ovid.com/jnls/jsip/fulltext/10.4103/jsip.jsip_2026_vol_abstract_s17~abstract-no-518-automated-individual-muscle-stimulator-for"
-        },
         "bibtex": "@article{pithwa2026abstract,\ntitle={Abstract No: 592 Impact of Intrinsic and Extrinsic Foot Muscle Exercises on Foot Posture Among Individuals with Pronated Feet: A Comparative Study},\nauthor={Pithwa, Urvi and Bambhaniya, Kalpana and Tank, Krupa},\njournal={Journal of Society of Indian Physiotherapists},\nvolume={10},\nnumber={1},\npages={137--138},\nyear={2026}}",
         "show_on_website": true,
         "show_in_resume": true,
@@ -198,9 +177,6 @@
             "Women's Health",
             "Yoga"
         ],
-        "links": {
-            "View Publication": "https://www.iapconference.in/"
-        },
         "bibtex": "",
         "badge": "",
         "show_on_website": true,
@@ -221,9 +197,6 @@
             "Telemedicine",
             "Women's Health"
         ],
-        "links": {
-            "View Publication": "https://www.iapconference.in/"
-        },
         "bibtex": "",
         "badge": "",
         "show_on_website": true,

@@ -1,60 +1,30 @@
 [
     {
-        "title": "Funding: RK FemTone",
-        "awarder": "World Physiotherapy Congress – 4th International Physiotherapy Conference, Tirana, Albania",
+        "title": "RK FemTone",
+        "awarder": "",
         "date": "2022",
-        "link": "https://example.org/ecls-2025/awards",
-        "badge": "Secured 3rd Rank",
+        "link": "",
+        "badge": "Funding: 6,70,000INR ($10,000CAD)",
         "show_on_website": true,
         "show_in_resume": true,
         "show_in_resume_short": false
     },
     {
-        "title": "Funding: RK BalTech",
-        "awarder": "World Physiotherapy Congress – 4th International Physiotherapy Conference, Tirana, Albania",
+        "title": "RKBaltech",
+        "awarder": "",
         "date": "2022",
-        "link": "https://example.org/ecls-2025/awards",
-        "badge": "Secured 3rd Rank",
+        "link": "",
+        "badge": "Copyright",
         "show_on_website": true,
         "show_in_resume": true,
         "show_in_resume_short": false
     },
     {
-        "title": "Copyright: RKBaltech",
-        "awarder": "World Physiotherapy Congress – 4th International Physiotherapy Conference, Tirana, Albania",
+        "title": "RK FemTone",
+        "awarder": "",
         "date": "2022",
-        "link": "https://example.org/ecls-2025/awards",
-        "badge": "Secured 3rd Rank",
-        "show_on_website": true,
-        "show_in_resume": true,
-        "show_in_resume_short": false
-    },
-    {
-        "title": "Patent: RK FemTone",
-        "awarder": "World Physiotherapy Congress – 4th International Physiotherapy Conference, Tirana, Albania",
-        "date": "2022",
-        "link": "https://example.org/ecls-2025/awards",
-        "badge": "Secured 3rd Rank",
-        "show_on_website": true,
-        "show_in_resume": true,
-        "show_in_resume_short": false
-    },
-    {
-        "title": "Paper Presentation Award",
-        "awarder": "World Physiotherapy Congress – 4th International Physiotherapy Conference, Tirana, Albania",
-        "date": "2022",
-        "link": "https://example.org/ecls-2025/awards",
-        "badge": "Secured 3rd Rank",
-        "show_on_website": true,
-        "show_in_resume": true,
-        "show_in_resume_short": false
-    },
-    {
-        "title": "Best Paper Presentation Award",
-        "awarder": "World Physiotherapy Congress – 4th International Physiotherapy Conference, Tirana, Albania",
-        "date": "2022",
-        "link": "https://example.org/ecls-2025/awards",
-        "badge": "Secured 3rd Rank",
+        "link": "",
+        "badge": "Patent",
         "show_on_website": true,
         "show_in_resume": true,
         "show_in_resume_short": false

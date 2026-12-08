@@ -11,9 +11,6 @@
             "Neuroscience"
         ],
         "image": "/images/project-5.jpeg",
-        "links": {
-            "Live Demo": "https://example.com/course-scheduler"
-        },
         "show_on_website": true,
         "show_on_homepage": false,
         "show_in_resume": false,
@@ -30,9 +27,6 @@
             "Technology"
         ],
         "image": "/images/project-7.jpg",
-        "links": {
-            "Live Demo": "https://example.com/course-scheduler"
-        },
         "show_on_website": true,
         "show_on_homepage": false,
         "show_in_resume": false,
@@ -48,10 +42,6 @@
             "Higher Mental Functions",
             "Neuropsychology"
         ],
-        "links": {
-            "GitHub": "https://example.com/janedoe/shift-bench",
-            "Website": "https://example.org/shift-bench"
-        },
         "image": "/images/project-1.jpg",
         "show_on_website": true,
         "show_on_homepage": true,
@@ -74,10 +64,6 @@
             "Metabolic Health",
             "Yoga"
         ],
-        "links": {
-            "GitHub": "https://example.com/janedoe/shapecheck",
-            "Paper": "https://example.org/preprints/shape-repair.pdf"
-        },
         "image": "/images/project-2.jpg",
         "show_on_website": true,
         "show_on_homepage": true,
@@ -95,9 +81,6 @@
             "Spirometry"
         ],
         "image": "/images/project-3.jpeg",
-        "links": {
-            "Live Demo": "https://example.com/course-scheduler"
-        },
         "show_on_website": true,
         "show_on_homepage": false,
         "show_in_resume": false,
@@ -114,9 +97,6 @@
             "Yoga"
         ],
         "image": "/images/project-4.jpg",
-        "links": {
-            "Live Demo": "https://example.com/course-scheduler"
-        },
         "show_on_website": true,
         "show_on_homepage": false,
         "show_in_resume": false,
@@ -132,9 +112,6 @@
             "Stress Management"
         ],
         "image": "/images/project-6.webp",
-        "links": {
-            "Live Demo": "https://example.com/course-scheduler"
-        },
         "show_on_website": true,
         "show_on_homepage": false,
         "show_in_resume": false,
@@ -151,9 +128,6 @@
             "Technology"
         ],
         "image": "/images/project-8.jpeg",
-        "links": {
-            "Live Demo": "https://example.com/course-scheduler"
-        },
         "show_on_website": true,
         "show_on_homepage": false,
         "show_in_resume": false,
