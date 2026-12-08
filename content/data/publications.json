@@ -1,0 +1,233 @@
+[
+    {
+        "title": "A Smart Mobile Application for Fall Risk Screening and Walking-Aid Decision Support in Older Adults",
+        "authors": [
+            "Urvi Pithwa",
+            "Priyanshu Rathod",
+            "Priya Desai",
+            "Krupa Tank",
+            "Amit Sharma",
+            "Foram Bhut",
+            "Divyesh Bavadiya",
+            "Hirak Pansuriya"
+        ],
+        "type": "conference",
+        "conference": "11th International Conference on Smart Cities & Applications (SCA'26), 2026",
+        "description": "Introduces a mobile clinical decision-support tool designed to screen fall risk and assist with appropriate walking-aid selection in older adults.",
+        "tags": [
+            "Risk Prediction",
+            "Preventive Care",
+            "Telemedicine"
+        ],
+        "links": {
+            "View Publication": "https://sca26.medi-asd.org/"
+        },
+        "bibtex": "",
+        "badge": "Government Funded",
+        "show_on_website": true,
+        "show_in_resume": true,
+        "show_in_resume_short": true
+    },
+    {
+        "title": "RK FemTone: A Wireless Pressure-Sensing Device Integrated with a Tailored Mobile Application for Pelvic Floor Evaluation and Biofeedback Rehabilitation",
+        "authors": [
+            "Krupa Tank",
+            "Priyanshu Rathod",
+            "Shweta Rakholiya",
+            "Sonal Gadhvi",
+            "Urvi Pithwa",
+            "Dhara Kotadiya",
+            "Sandip Panchasara",
+            "Vidhisha Kakkad"
+        ],
+        "type": "conference",
+        "conference": "11th International Conference on Smart Cities & Applications (SCA'26), 2026",
+        "description": "Presents a wireless pressure sensing system paired with a dedicated mobile app to support pelvic floor muscle evaluation and biofeedback training.",
+        "tags": [
+            "IoT",
+            "Rehabilitation",
+            "Telemedicine",
+            "Wearables",
+            "Women's Health"
+        ],
+        "links": {
+            "View Publication": "https://sca26.medi-asd.org/"
+        },
+        "bibtex": "",
+        "badge": "Government Funded and Patent Filed",
+        "show_on_website": true,
+        "show_in_resume": true,
+        "show_in_resume_short": true
+    },
+    {
+        "title": "RK BalTech: Development and Clinical Validation of a Wearable Inertial Sensor-Based Device for Objective Balance Assessment",
+        "authors": [
+            "Shweta Rakholiya",
+            "Priyanshu Rathod",
+            "Krupa Tank",
+            "Hiral Panchasara",
+            "Urvi Pithwa",
+            "Mehul Dabhi"
+        ],
+        "type": "conference",
+        "conference": "11th International Conference on Smart Cities & Applications (SCA'26), 2026",
+        "description": "Details the development and clinical validation of a wearable inertial sensor system for quantitative, objective assessment of postural balance.",
+        "tags": [
+            "AI/ML",
+            "IoT",
+            "Telemedicine",
+            "Wearables"
+        ],
+        "links": {
+            "View Publication": "https://sca26.medi-asd.org/"
+        },
+        "bibtex": "",
+        "badge": "Government Funded and Copyrighted",
+        "show_on_website": true,
+        "show_in_resume": true,
+        "show_in_resume_short": true
+    },
+    {
+        "title": "AI-Enabled Systems for Early Detection and Prescription of Walking Aids to Prevent Falls in Elderly Adults: A Systematic Review",
+        "authors": [
+            "Priya Desai",
+            "Priyanshu Rathod",
+            "Urvi Pithwa"
+        ],
+        "type": "conference",
+        "conference": "11th International Conference on Smart Cities & Applications (SCA'26), 2026",
+        "description": "Synthesizes evidence on artificial intelligence-driven approaches for early fall-risk detection and assistive mobility device prescription in older adults.",
+        "tags": [
+            "AI/ML",
+            "Risk Prediction",
+            "Telemedicine"
+        ],
+        "links": {
+            "View Publication": "https://sca26.medi-asd.org/"
+        },
+        "bibtex": "",
+        "badge": "Government Funded",
+        "show_on_website": true,
+        "show_in_resume": true,
+        "show_in_resume_short": true
+    },
+    {
+        "title": "Virtual Reality Gaming-Based Postural Retraining in Geriatric Balance Training and Fall Prevention Programs",
+        "authors": [
+            "Kruti Jani",
+            "Urvi Pithwa"
+        ],
+        "type": "journal",
+        "conference": "Journal of Society of Indian Physiotherapists",
+        "description": "To evaluate the effectiveness of Virtual Reality-based postural retraining in reducing fall risk and improving balance in community-dwelling geriatric individuals.",
+        "tags": [
+            "Risk Prediction",
+            "Telemedicine",
+            "AR/VR"
+        ],
+        "links": {
+            "View Publication": "https://www.ovid.com/jnls/jsip/fulltext/10.4103/jsip.jsip_2026_vol_abstract_s65~abstract-no-581-virtual-reality-gaming-based-postural"
+        },
+        "bibtex": "@article{jani2026abstract,\ntitle={Abstract No: 581 Virtual Reality Gaming-Based Postural Retraining in Geriatric Balance Training and Fall Prevention Programs},\nauthor={Jani, Kruti and Pithwa, Urvi},\njournal={Journal of Society of Indian Physiotherapists},\nvolume={10},\nnumber={1},\npages={118--119},\nyear={2026}}",
+        "badge": "",
+        "show_on_website": true,
+        "show_in_resume": true,
+        "show_in_resume_short": true
+    },
+    {
+        "title": "Impact of Intrinsic and Extrinsic Foot Muscle Exercises on Foot Posture Among Individuals with Pronated Feet: A Comparative Study",
+        "authors": [
+            "Urvi Pithwa",
+            "Kalpana Bambhaniya",
+            "Krupa Tank"
+        ],
+        "type": "journal",
+        "conference": "Journal of Society of Indian Physiotherapists",
+        "description": "Compare the effectiveness of intrinsic versus extrinsic foot muscle exercises on foot posture in individuals with pronated feet.",
+        "tags": [
+            "Exercise",
+            "Musculoskeletal",
+            "Rehabilitation",
+            "Sports"
+        ],
+        "links": {
+            "View Publication": "https://www.ovid.com/jnls/jsip/fulltext/10.4103/jsip.jsip_2026_vol_abstract_s100~abstract-no-592-impact-of-intrinsic-and-extrinsic-foot"
+        },
+        "bibtex": "@article{pithwa2026abstract, \n title={Abstract No: 592 Impact of Intrinsic and Extrinsic Foot Muscle Exercises on Foot Posture Among Individuals with Pronated Feet: A Comparative Study}, \n author={Pithwa, Urvi and Bambhaniya, Kalpana and Tank, Krupa}, \n journal={Journal of Society of Indian Physiotherapists}, \n volume={10}, \n number={1},\n pages={137--138}, \n year={2026}}",
+        "show_on_website": true,
+        "show_in_resume": true,
+        "show_in_resume_short": true
+    },
+    {
+        "title": "Automated Individual Muscle Stimulator For Bell’s Palsy: Development and Evaluation of A Portable Neurorehabilitation Device",
+        "authors": [
+            "Kruti Jani",
+            "Radhika Baldha",
+            "Urvi Pithwa",
+            "Chirag Solanki"
+        ],
+        "type": "journal",
+        "conference": "Journal of Society of Indian Physiotherapists",
+        "description": "This study developed a portable, automated muscle stimulator for Bell's palsy to provide precise, targeted facial muscle stimulation with least dependency on therapist intervention.",
+        "tags": [
+            "IoT",
+            "Musculoskeletal",
+            "Preventive Care",
+            "Rehabilitation",
+            "Telemedicine"
+        ],
+        "links": {
+            "View Publication": "https://www.ovid.com/jnls/jsip/fulltext/10.4103/jsip.jsip_2026_vol_abstract_s17~abstract-no-518-automated-individual-muscle-stimulator-for"
+        },
+        "bibtex": "@article{pithwa2026abstract,\ntitle={Abstract No: 592 Impact of Intrinsic and Extrinsic Foot Muscle Exercises on Foot Posture Among Individuals with Pronated Feet: A Comparative Study},\nauthor={Pithwa, Urvi and Bambhaniya, Kalpana and Tank, Krupa},\njournal={Journal of Society of Indian Physiotherapists},\nvolume={10},\nnumber={1},\npages={137--138},\nyear={2026}}",
+        "show_on_website": true,
+        "show_in_resume": true,
+        "show_in_resume_short": true
+    },
+    {
+        "title": "Integrating Yoga into Women's Health: Exploring the Impact on Premenstrual and Menstrual Disorder",
+        "authors": [
+            "Urvi Pithwa",
+            "Krupa Tank"
+        ],
+        "type": "conference",
+        "conference": "62nd IAP National Conference, 2025",
+        "description": "Explores the therapeutic potential of structured yoga practices in managing premenstrual and menstrual symptoms as part of holistic women's health care.",
+        "tags": [
+            "Preventive Care",
+            "Women's Health",
+            "Yoga"
+        ],
+        "links": {
+            "View Publication": "https://www.iapconference.in/"
+        },
+        "bibtex": "",
+        "badge": "",
+        "show_on_website": true,
+        "show_in_resume": true,
+        "show_in_resume_short": true
+    },
+    {
+        "title": "Menopausal Health and Virtual Reality: Opportunities for Symptom Alleviation: A Narrative Review",
+        "authors": [
+            "Urvi Pithwa",
+            "Krupa Tank"
+        ],
+        "type": "conference",
+        "conference": "62nd IAP National Conference, 2025",
+        "description": "Reviews emerging opportunities and clinical considerations for using virtual reality interventions to support symptom management during menopause.",
+        "tags": [
+            "Preventive Care",
+            "Telemedicine",
+            "Women's Health"
+        ],
+        "links": {
+            "View Publication": "https://www.iapconference.in/"
+        },
+        "bibtex": "",
+        "badge": "",
+        "show_on_website": true,
+        "show_in_resume": true,
+        "show_in_resume_short": true
+    }
+]

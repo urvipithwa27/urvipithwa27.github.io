@@ -97,8 +97,8 @@ Only `name` is required. Everything else has a sensible default.
 
 | Field | Type | Meaning |
 |---|---|---|
-| `resume` | path | Full CV, e.g. `"/Jane_Doe_CV.pdf"`. Shows a download button in the hero; the generator writes the PDF here. |
-| `resume_short` | path | Short resume, e.g. `"/Jane_Doe_Resume.pdf"`. Second hero button. |
+| `resume` | path | Full CV, e.g. `"/Jane_Doe_CV.pdf"`. Shown by the hero's single download button when configured; the generator writes the PDF here. |
+| `resume_short` | path | Short resume, e.g. `"/Jane_Doe_Resume.pdf"`. Used by the hero button only when `resume` is not configured. |
 | `resume_contact.website` | string | Shown on the resume, without `https://`: `"janedoe.example.com"`. |
 | `resume_contact.website_url` | URL | Default: `https://<website>`. |
 | `resume_contact.email` | email | |
@@ -142,8 +142,7 @@ llms.txt, RSS and the search box skip it too.
 
 | Key | Default |
 |---|---|
-| `resumeButton` | `"Download Full Resume"` |
-| `resumeShortButton` | `"Download Short Resume"` |
+| `resumeButton` | `"Download Resume"` |
 | `experienceTitle` | `"Research & Professional Experience"` |
 | `footerHeading` | `"Connect with Me"` |
 | `contactHeading` | `"Get in Touch"` |

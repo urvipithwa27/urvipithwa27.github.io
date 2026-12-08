@@ -1,0 +1,68 @@
+{
+    "name": "Urvi Pithwa",
+    "initials": "UP",
+    "title": "Master of Physiotherapy (M.P.T.)",
+    "homepageTitle": "Urvi Pithwa",
+    "institution": "RK University",
+    "institutionUrl": "https://rku.ac.in/",
+    "siteUrl": "https://urvipithwa.me",
+    "email": "urvipithwa27@gmail.com",
+    "image": "/images/urvi-pithwa.jpeg",
+    "favicon": "/images/favicon.ico",
+    "bio": "Urvi Pithwa is a Master of Physiotherapy (M.P.T.) at RK University.",
+    "intro": "I am a curious researcher, educator, and a physiotherapist with over 8 years of combined academic and clinical experience. I hold an MPT in Neuromuscular Sciences and have supervised 6 master’s theses and 13 undergraduate projects. My research expertise lies primarily in interdisciplinary studies and bridges Neuromuscular  Rehabilitation, Pelvic Floor Therapies, Preventive Care, Women’s Health and Yoga-based physiotherapy with modern technology (e.g., AI/ML, AR/VR, wearables, IoT, and Telemedicine). Spanning over 8 publications and conferences, my research has had a significant positive impact on society as evidenced by 1 patent, 1 copyright and the equivalent of $10,000 CAD in funding. While outside the lab and clinic, I am a dedicated Yoga practitioner, music enthusiast, an avid reader of classical philosophy and an adventure-seeker at heart who hopes to be a globetrotter one day.",
+    "resume": "/CV.pdf",
+    "resume_short": "/Resume.pdf",
+    "resume_contact": {
+        "website": "urvipithwa.me",
+        "website_url": "https://urvipithwa.me",
+        "email": "urvipithwa27@gmail.com",
+        "github": "github.com/urvipithwa27",
+        "linkedin": "www.linkedin.com/in/urvi-pithwa-06ba5a1b2"
+    },
+    "contactEmails": [
+        "urvipithwa27@gmail.com"
+    ],
+    "contactText": "You can reach me at **urvipithwa27 AT gmail DOT com**.",
+    "footerText": "Built with the academic website template.",
+    "footerLinks": {
+        "Google Scholar": "https://scholar.google.ca/citations?user=BTtqUR0AAAAJ",
+        "GitHub": "https://github.com/urvipithwa27",
+        "LinkedIn": "https://www.linkedin.com/in/urvi-pithwa/"
+    },
+    "publicationCategories": [
+        "Preventive Care",
+        "Telemedicine",
+        "Women's Health"
+    ],
+    "categoryDescriptions": {
+        "Machine Learning": "Robust models and honest benchmarks.",
+        "Systems": "Distributed training and efficient infrastructure.",
+        "Software Engineering": "Testing and repairing ML code."
+    },
+    "blogDescription": "Posts by Urvi Pithwa.",
+    "features": {
+        "about": true,
+        "publications": true,
+        "researchGraph": false,
+        "projects": true,
+        "experience": true,
+        "education": true,
+        "blogs": false,
+        "news": true,
+        "talks": true,
+        "services": true,
+        "skills": true,
+        "awards": true,
+        "contact": true,
+        "linktree": false
+    },
+    "labels": {
+        "skillCategories": {
+            "ml-and-data": "ML & Data"
+        }
+    },
+    "theme": {
+        "headingFont": "Space Grotesk"
+    }
+}

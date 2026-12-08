@@ -1,0 +1,17 @@
+{
+    "neurorehabilitation": ["Balance-Coordination","Higher Mental Function","Motor Control","Neuroplasticity","Postural Training"],
+    "women’s-health-and-integrative-therapeutics": ["Non-Invasive Biofeedback","PCOS","Psychological Well-Being", "Pelvic Floor Rehabilitation", "Post-Menopausal Cognitive Function", "Pranayama", "Yoga"],
+    "Rehabilitation & Research Technology": ["AI","GitHub","Jupyter Notebook","LaTeX","Matplotlib","Python","VR","VS Code","Wearables and Biofeedback Devices"],
+    "resume_skills": {
+        "Languages": ["Python", "C++", "JavaScript"],
+        "Machine Learning": ["PyTorch", "JAX", "scikit-learn"],
+        "Systems": ["Slurm", "Ray", "Kubernetes"],
+        "Tools": ["Git", "Docker", "LaTeX"],
+        "resume_skills_long_override": {
+            "Machine Learning": ["PyTorch", "JAX", "scikit-learn", "pandas", "Hugging Face Transformers"]
+        },
+        "resume_skills_short_merge": {
+            "Systems": "Tools"
+        }
+    }
+}

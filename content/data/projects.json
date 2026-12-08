@@ -1,0 +1,162 @@
+[
+     {
+        "title": "The Influence of AI on Memory, Attention, and Problem-Solving: An Observational Study on College Students",
+        "start": "2025",
+        "end": "2025",
+        "description": "Investigated how frequent use of AI tools correlates with working memory, sustained attention, and analytical problem-solving skills in university students. \n Explored cognitive offloading behaviors and their implications for academic learning and neurocognitive health.",
+        "skills": [
+            "AI/ML",
+            "Attention & Memory",
+            "Cognition",
+            "Neuroscience"
+        ],
+        "image": "/images/project-5.jpeg",
+        "links": {
+            "Live Demo": "https://example.com/course-scheduler"
+        },
+        "show_on_website": true,
+        "show_on_homepage": false,
+        "show_in_resume": false,
+        "show_in_resume_short": false
+    },
+    {
+        "title": "Evaluating the Behavioral and Emotional Health of School-Going Children by Using Smartphones in Rajkot City Using SDQ and SAS Scales: An Observational Study",
+        "start": "2022",
+        "end": "2022",
+        "description": "Evaluated smartphone usage patterns and their association with behavioural and emotional well-being among school-going children in Rajkot using validated SDQ and SAS scales.",
+        "skills": [
+            "Child Psychology",
+            "Emotional Health",
+            "Technology"
+        ],
+        "image": "/images/project-7.jpg",
+        "links": {
+            "Live Demo": "https://example.com/course-scheduler"
+        },
+        "show_on_website": true,
+        "show_on_homepage": false,
+        "show_in_resume": false,
+        "show_in_resume_short": false
+    },
+    {
+        "title": "Evaluation of Higher Mental Functions in Geriatric Population",
+        "start": "2017",
+        "end": "2017",
+        "description": "Assessed cognitive domains—including memory, attention, executive function, and orientation—in older adults using standardized neuropsychological screening scales. \n Analyzed age-related cognitive patterns to support early identification of mild cognitive impairment and guide targeted neurorehabilitation strategies.",
+        "skills": [
+            "Cognition",
+            "Higher Mental Functions",
+            "Neuropsychology"
+        ],
+        "links": {
+            "GitHub": "https://example.com/janedoe/shift-bench",
+            "Website": "https://example.org/shift-bench"
+        },
+        "image": "/images/project-1.jpg",
+        "show_on_website": true,
+        "show_on_homepage": true,
+        "show_in_resume": true,
+        "show_in_resume_short": true,
+        "resume_type": "Research Project",
+        "resume_skills": "Python, PyTorch, Benchmarking",
+        "resume_description": [
+            "Collected 40 natural distribution shifts and built a nightly-updated robustness leaderboard",
+            "Released the benchmark as an open-source Python package used by 3 research groups"
+        ]
+    },
+    {
+        "title": "Effect of Yogasana on Patients with Type II Diabetes Mellitus: An Experimental Study",
+        "start": "2016",
+        "end": "2016",
+        "description": "Evaluated the clinical impact of a structured Yogasana protocol on glycemic control, metabolic parameters, and functional well-being in patients with Type II Diabetes Mellitus. \n Demonstrated improvements in physiological regulation and quality of life as an adjunct to standard diabetes management.",
+        "skills": [
+            "Diabetes",
+            "Metabolic Health",
+            "Yoga"
+        ],
+        "links": {
+            "GitHub": "https://example.com/janedoe/shapecheck",
+            "Paper": "https://example.org/preprints/shape-repair.pdf"
+        },
+        "image": "/images/project-2.jpg",
+        "show_on_website": true,
+        "show_on_homepage": true,
+        "show_in_resume": true,
+        "show_in_resume_short": false
+    },
+    {
+        "title": "Effect of Body Mass Index on Lung Function in Healthy Individuals: An Experimental Study",
+        "start": "2015",
+        "end": "2015",
+        "description": "Investigated the relationship between Body Mass Index (BMI) variations and pulmonary function parameters (FVC, FEV1, PEFR) using computerized spirometry. \n Identified key anthropometric influences on respiratory mechanics to inform preventive cardiopulmonary physiotherapy.",
+        "skills": [
+            "Body Mass Index (BMI)",
+            "Cardiopulmonary",
+            "Spirometry"
+        ],
+        "image": "/images/project-3.jpeg",
+        "links": {
+            "Live Demo": "https://example.com/course-scheduler"
+        },
+        "show_on_website": true,
+        "show_on_homepage": false,
+        "show_in_resume": false,
+        "show_in_resume_short": false
+    },
+    {
+        "title": "Yoga-Based Intervention on Stress and Fatigue: The Role of Surya Namaskar in Housewives",
+        "start": "2026",
+        "end": "2026",
+        "description": "Examined the efficacy of regular Surya Namaskar practice in reducing perceived psychological stress and physical fatigue among homemakers. \n Highlighted accessible mind-body movement protocols for improving daily energy levels and emotional resilience.",
+        "skills": [
+            "Mind-Body Interventions",
+            "Stress Management",
+            "Yoga"
+        ],
+        "image": "/images/project-4.jpg",
+        "links": {
+            "Live Demo": "https://example.com/course-scheduler"
+        },
+        "show_on_website": true,
+        "show_on_homepage": false,
+        "show_in_resume": false,
+        "show_in_resume_short": false
+    },
+    {
+        "title": "Exploring the Correlation Between Core Muscle Strength and Stress Level in College Students: An Observational Study",
+        "start": "2025",
+        "end": "2025",
+        "description": "Analysed the relationship between core trunk endurance/strength and perceived psychological stress levels in young adults. \n Explored the mind-body connection linking postural stability, somatic tension, and academic stress.",
+        "skills": [
+            "Mind-Body Connection",
+            "Stress Management"
+        ],
+        "image": "/images/project-6.webp",
+        "links": {
+            "Live Demo": "https://example.com/course-scheduler"
+        },
+        "show_on_website": true,
+        "show_on_homepage": false,
+        "show_in_resume": false,
+        "show_in_resume_short": false
+    },
+    {
+        "title": "Can Checking Mobile Phone Immediately After Waking Up Can Cause Stress, Anxiety and Depression in College Going Students?",
+        "start": "2022",
+        "end": "2022",
+        "description": "Examined the psychological impact of immediate morning smartphone exposure on stress, anxiety, and depressive symptoms among college students.",
+        "skills": [
+            "Child Psychology",
+            "Mental Health",
+            "Technology"
+        ],
+        "image": "/images/project-8.jpeg",
+        "links": {
+            "Live Demo": "https://example.com/course-scheduler"
+        },
+        "show_on_website": true,
+        "show_on_homepage": false,
+        "show_in_resume": false,
+        "show_in_resume_short": false
+    }
+]

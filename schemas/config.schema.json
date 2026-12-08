@@ -119,7 +119,7 @@
         },
         "resume_short": {
             "type": "string",
-            "description": "Short resume PDF path under public/ (e.g. \"/Jane_Doe_Resume.pdf\"). Adds a second hero button; generated like resume."
+            "description": "Short resume PDF path under public/ (e.g. \"/Jane_Doe_Resume.pdf\"). Used for the hero button when resume is not configured; generated like resume."
         },
         "resume_contact": {
             "type": "object",
@@ -260,13 +260,8 @@
             "properties": {
                 "resumeButton": {
                     "type": "string",
-                    "description": "Hero button for resume.",
-                    "default": "Download Full Resume"
-                },
-                "resumeShortButton": {
-                    "type": "string",
-                    "description": "Hero button for resume_short.",
-                    "default": "Download Short Resume"
+                    "description": "Hero resume button.",
+                    "default": "Download Resume"
                 },
                 "experienceTitle": {
                     "type": "string",
